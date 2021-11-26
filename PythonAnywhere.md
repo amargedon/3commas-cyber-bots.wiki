@@ -24,4 +24,6 @@ python3 <ADDANYOTHERSCRIPT> &
 Update the file with your username, folder structure and desired python scripts to execute
 Once you are ready to run an always on task, go to Tasks page. In the always on tasks bar add the --- home/USERNAME/FOLDER/runAllScripts.sh
 After a few seconds the status will go from starting to running. 
-In the Actions (View Task Log -Icon with lines) you can view the status/output of the python scripts
+In the Actions (View Task Log -Icon with lines) you can view the status/output of the python scripts.
+
+You can find more information about Always-on here: https://help.pythonanywhere.com/pages/AlwaysOnTasks/
