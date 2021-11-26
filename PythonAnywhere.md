@@ -1,5 +1,3 @@
-# PythonAnywhere Notes
-
 ## Security
 Because you store your 3Commas API keys in the cloud, make sure to use a unique and difficult password to protect your PythonAnywhere account.
 It's adviced to also enable 2Factor authentication for extra protection. (under account/security)
