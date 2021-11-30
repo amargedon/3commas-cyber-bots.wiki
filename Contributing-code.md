@@ -53,7 +53,7 @@ Counting objects: 100% (3/3), done.
 Writing objects: 100% (3/3), 918 bytes | 918.00 KiB/s, done.
 Total 3 (delta 0), reused 0 (delta 0)
 Remote: Create a pull request for ‘new_branch’ on GitHub by visiting:
-Remote:   http://github.com/example/Demo/pull/new/new_branch
+Remote:   http://github.com/cyberjunky/3commas-cyber-bots/pull/new/new_branch
 Remote:
  * [new branch]         new_branch -> new_branch
 ```
