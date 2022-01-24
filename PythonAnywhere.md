@@ -142,10 +142,10 @@ Make script executable:
 
 Once you are ready to run an always-on task, go to Tasks page. In the Always-on section find the task bar and enter the following entry.
 
-![Create](https://raw.githubusercontent.com/wiki/cyberjunky/3commas-cyber-bots/images/pythonanywhere-create.png)
+![Create](https://raw.githubusercontent.com/wiki/cyberjunky/3commas-cyber-bots/images/pythonanywhere-alwayson-create.png)
 
 After a few seconds the status will go from starting to running.  
-In the Actions (View Task Log -Icon with lines) you can view the status/output of the python scripts.  
+In the Actions (View Task Log - Icon with lines) you can view the status/output of the python scripts.  
 It will look something like this (for compound.py)  
 ```
 Jan 24 20:27:23 2022-01-24 21:27:23 - compound - INFO - 3C Cyber Bot-Helper compound
@@ -161,6 +161,9 @@ Jan 24 20:27:29 2022-01-24 21:27:29 - compound - INFO - Next update in 3600 Seco
 Jan 24 20:27:29 2022-01-24 21:27:29 - compound - INFO - Notifying 1 service(s) asynchronously.
 Jan 24 20:27:30 2022-01-24 21:27:30 - compound - INFO - Sent Telegram notification.
 ```
-![Tasks](https://raw.githubusercontent.com/wiki/cyberjunky/3commas-cyber-bots/images/pythonanywhere-tasks.png)
+
+You can click on 'Fetch process list' button to see the running processes: (for compound.py)  
+
+![Tasks](https://raw.githubusercontent.com/wiki/cyberjunky/3commas-cyber-bots/images/pythonanywhere-alwayson-tasks.png)
 
 You can find more information about Always-on here: https://help.pythonanywhere.com/pages/AlwaysOnTasks/
