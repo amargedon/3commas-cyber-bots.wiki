@@ -128,7 +128,20 @@ python3 <ADDANYOTHERSCRIPT> &
 ```
 Update the `cd` directory with the correct path for your installation, and add desired python script(s) to run.
 ```
-Once you are ready to run an always on task, go to Tasks page. In the always on tasks bar add the --- home/USERNAME/FOLDER/runAllScripts.sh
+15:11 ~/3commas-cyber-bots (main)$ cat startup.sh 
+#!/bin/bash
+cd /home/cyberjunky/3commas-cyber-bots
+python3 compound.py &
+```
+Make script executable:
+```
+15:11 ~/3commas-cyber-bots (main)$ chmod +x startup.sh 
+```
+
+Once you are ready to run an always on task, go to Tasks page. In the Always-on section find the task bar and add the full path and name of the startup file you created, for example"
+
+
+add the --- home/USERNAME/FOLDER/runAllScripts.sh
 After a few seconds the status will go from starting to running. 
 In the Actions (View Task Log -Icon with lines) you can view the status/output of the python scripts.
 
