@@ -131,7 +131,8 @@ And put this as content:
 ```
 #!/bin/bash
 cd ~/3commas-cyber-bots
-python3 compound.py
+python3 compound.py &
+python3 coinmarketcap.py
 ```
 Add desired python script(s) to run.
 
