@@ -4,9 +4,10 @@ Also enable 2-Factor authentication for extra protection. (Look under account/se
 
 ## Install 
 
-Go to PythonAnywhere at (for EU) https://eu.pythonanywhere.com/ and create free account, view your Dashboard and click on 'Bash' button un![Console](https://raw.githubusercontent.com/wiki/cyberjunky/3commas-cyber-bots/images/pythonanywhere-console.png)der New Console:
+Go to PythonAnywhere at (for EU) https://eu.pythonanywhere.com/ and create free account, view your Dashboard and click on 'Bash' button under New Console:
+![Console](https://raw.githubusercontent.com/wiki/cyberjunky/3commas-cyber-bots/images/pythonanywhere-console.png)
 
-And run: (you can copy and paste with Ctrl-c/Ctrl-v)
+Then download software, run: (you can copy and paste with Ctrl-c/Ctrl-v)
 ```
 $ git clone https://github.com/cyberjunky/3commas-cyber-bots.git
 $ cd 3commas-cyber-bots
