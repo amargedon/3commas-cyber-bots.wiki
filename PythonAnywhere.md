@@ -7,6 +7,13 @@ Also enable 2-Factor authentication for extra protection. (Look under account/se
 Go to PythonAnywhere at (for EU) https://eu.pythonanywhere.com/ and create free account, view your Dashboard and click on 'Bash' button under New Console:
 ![Console](https://raw.githubusercontent.com/wiki/cyberjunky/3commas-cyber-bots/images/pythonanywhere-console.png)
 
+Check if the time is correct, if not set your Timezone like so: (example for the Netherlands)
+```
+20:22 ~ $ echo 'export TZ="/usr/share/zoneinfo/Europe/Amsterdam"' >>~/.bashrc
+```
+
+Then stop and restart the Bash console.
+
 Then download software, run: (you can copy and paste with Ctrl-c/Ctrl-v)
 ```
 $ git clone https://github.com/cyberjunky/3commas-cyber-bots.git
@@ -123,27 +130,40 @@ This script executes the required python scripts that otherwise would need a sep
 And put this as content:
 ```
 #!/bin/bash
-cd /home/<YOURUSERNAME>/3commas-cyber-bots
-python3 compound.py &
-python3 <ADDANYOTHERSCRIPT> &
+cd ~/3commas-cyber-bots
+python3 compound.py
 ```
-Update the `cd` directory with the correct path for your installation, and add desired python script(s) to run.
-```
-15:11 ~/3commas-cyber-bots (main)$ cat startup.sh 
-#!/bin/bash
-cd /home/cyberjunky/3commas-cyber-bots
-python3 compound.py &
-```
+Add desired python script(s) to run.
+
 Make script executable:
 ```
-15:11 ~/3commas-cyber-bots (main)$ chmod +x startup.sh 
+15:11 $ chmod +x startup.sh 
 ```
 
-Once you are ready to run an always on task, go to Tasks page. In the Always-on section find the task bar and add the full path and name of the startup file you created, for example"
+Once you are ready to run an always-on task, go to Tasks page. In the Always-on section find the task bar and enter the following entry.
 
+![Create](https://raw.githubusercontent.com/wiki/cyberjunky/3commas-cyber-bots/images/pythonanywhere-alwayson-create.png)
 
-add the --- home/USERNAME/FOLDER/runAllScripts.sh
-After a few seconds the status will go from starting to running. 
-In the Actions (View Task Log -Icon with lines) you can view the status/output of the python scripts.
+After a few seconds the status will go from starting to running.  
+In the Actions (View Task Log - Icon with lines) you can view the status/output of the python scripts.  
+It will look something like this (for compound.py)  
+```
+Jan 24 20:27:23 2022-01-24 21:27:23 - compound - INFO - 3C Cyber Bot-Helper compound
+Jan 24 20:27:23 2022-01-24 21:27:23 - compound - INFO - Started on Monday 21:27:23 2022-01-24
+Jan 24 20:27:23 2022-01-24 21:27:23 - compound - INFO - Notifications are enabled
+Jan 24 20:27:23 2022-01-24 21:27:23 - compound - INFO - Loaded configuration from '/home/cyberjunky/3commas-cyber-bots/compound.ini'
+Jan 24 20:27:23 2022-01-24 21:27:23 - compound - INFO - Database '/home/cyberjunky/3commas-cyber-bots/compound.sqlite3' opened successfully
+Jan 24 20:27:23 2022-01-24 21:27:23 - compound - INFO - Reloaded configuration from '/home/cyberjunky/3commas-cyber-bots/compound.ini'
+Jan 24 20:27:29 2022-01-24 21:27:29 - compound - INFO - Fetched the deals for bot OK (0 deals)
+Jan 24 20:27:29 2022-01-24 21:27:29 - compound - INFO - Binance BUSD Multi Long Bot Heinrich Bakkus - 648 BUSD AR20 30 min
+Jan 24 20:27:29 No (new) deals found for this bot!
+Jan 24 20:27:29 2022-01-24 21:27:29 - compound - INFO - Next update in 3600 Seconds at 22:27:29
+Jan 24 20:27:29 2022-01-24 21:27:29 - compound - INFO - Notifying 1 service(s) asynchronously.
+Jan 24 20:27:30 2022-01-24 21:27:30 - compound - INFO - Sent Telegram notification.
+```
+
+You can click on 'Fetch process list' button to see the running processes: (for compound.py)  
+
+![Tasks](https://raw.githubusercontent.com/wiki/cyberjunky/3commas-cyber-bots/images/pythonanywhere-alwayson-tasks.png)
 
 You can find more information about Always-on here: https://help.pythonanywhere.com/pages/AlwaysOnTasks/
