@@ -125,7 +125,8 @@ First you need to create a startup script with the bot helper(s) you want to run
 This script executes the required python scripts that otherwise would need a separate command in a separate console.
 
 ```
-14:55 ~/3commas-cyber-bots (main)$ nano startup.sh
+14:55 ~/3commas-cyber-bots (main)$ cd
+14:55 ~ $ nano startup.sh
 ```
 And put this as content:
 ```
