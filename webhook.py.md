@@ -97,32 +97,3 @@ Using bots configured under control-botids
 ```
 
 ### Example output
-
-![Watchlist](images/watchlist.png)
-
-### Format
-
-Format of the telegram messages support are:  
-
-Trigger bot(s) with start deal asap for this pair
-```
-BINANCE
-#USDT_BTC
-LONG
-```
-
-Close any active deals for the bot(s) configured for this pair:
-```
-BINANCE
-#USDT_BTC
-CLOSE
-```
-Or
-```
-BINANCE
-#USDT_BTC
-LONG
-CLOSE
-```
-
-Exchange can be 'BINANCE', 'KUCOIN' or 'FTX'
