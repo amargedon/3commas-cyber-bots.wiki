@@ -6,7 +6,7 @@
 Scripts
 --------------------------------------------
 
-* `GalaxyScore script`_
+* `GalaxyScore`_
 * `AltRank script`_
 * `CoinMarketCap script`_
 * `BotAssistExplorer script`_
@@ -21,7 +21,7 @@ Scripts
 * `DealCluster script`_
 * `BotWatcher script`_
 
-.. _`GalaxyScore script`: https://github.com/3commas-cyber-bots/wiki/GalaxyScore
+.. _`GalaxyScore`: https://github.com/3commas-cyber-bots/wiki/GalaxyScore.md
 
 * [[How to contribute code|How-to-contribute-code]]  
 * [[Installation on PythonAnywhere Howto|pythonanywhere]]
