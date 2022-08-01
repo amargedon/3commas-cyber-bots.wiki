@@ -36,17 +36,33 @@ Scripts
 .. _`BotWatcher`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/BotWatcher
 
 --------------------------------------------
-Scripts
+Installation
 --------------------------------------------
+* `Getting started`_
+* `Linux`_
+* `PythonAnywhere`_
+* `Microsoft Windows`_
+* `Synology NAS`_ 
+* `Oracle Cloud`_
+* `Docker`_
+
+.. _`Getting started`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Getting_Started
+.. _`Linux`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Linux
+.. _`PythonAnywhere`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/PythonAnywhere
+.. _`Microsoft Windows`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Microsoft_Windows
+.. _`Synology NAS`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Synology_NAS
+.. _`Oracle Cloud`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Oracle_Cloud
+.. _`Docker`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Docker
+
 -----------------------------------------------------------------
 Community
 -----------------------------------------------------------------
-
 * `Help and support`_
 * `Contributing`_
 * `Donate`_
+* `Thanks to`_
 
-* [[How to contribute code|How-to-contribute-code]]  
-* [[Installation on PythonAnywhere Howto|pythonanywhere]]
-* [[Installation on Windows Howto|Installation-on-windows]]
-* [[Installation on Synology NAS Howto|Installation-on-synologynas]]
+.. _`Help and Support`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Help_and_Support
+.. _`Contributing`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Contributing
+.. _`Donate`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Donate
+.. _`Thanks to`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Thanks
