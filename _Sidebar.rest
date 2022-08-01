@@ -21,7 +21,7 @@ Scripts
 * `DealCluster script`_
 * `BotWatcher script`_
 
-.. _`GalaxyScore`: https://github.com/3commas-cyber-bots/wiki/GalaxyScore.md
+.. _`GalaxyScore`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/GalaxyScore
 
 * [[How to contribute code|How-to-contribute-code]]  
 * [[Installation on PythonAnywhere Howto|pythonanywhere]]
