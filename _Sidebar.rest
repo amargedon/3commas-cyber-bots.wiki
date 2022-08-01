@@ -1,0 +1,23 @@
+--------------------------------------------
+Scripts
+--------------------------------------------
+
+* `GalaxyScore script`_
+* `AltRank script`_
+* `CoinMarketCap script`_
+* `BotAssistExplorer script`_
+* `TrailingStopLoss script`_  
+* `TrailingStopLoss and TakeProfit script`_
+* `Compound script`_
+* `Watchlist script`_
+* `Watchlist 100Eyes script`_
+* `Watchlist Hodloo script`_
+* `Watchlist Telegram script`_
+* `TakeProfit Increment script`_
+* `DealCluster script`_
+* `BotWatcher script`_
+
+* [[How to contribute code|How-to-contribute-code]]  
+* [[Installation on PythonAnywhere Howto|pythonanywhere]]
+* [[Installation on Windows Howto|Installation-on-windows]]
+* [[Installation on Synology NAS Howto|Installation-on-synologynas]]
