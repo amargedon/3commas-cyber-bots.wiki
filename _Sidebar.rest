@@ -57,7 +57,7 @@ Installation
 -----------------------------------------------------------------
 Community
 -----------------------------------------------------------------
-* `Help and support`_
+* `Help and Support`_
 * `Contributing`_
 * `Donate`_
 * `Thanks to`_
