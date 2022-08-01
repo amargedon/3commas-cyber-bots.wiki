@@ -1,6 +1,6 @@
-* `Home`_
+* `3Commas Cyber Bots Home`_
 
-.. _`Home`: https://github.com/3commas-cyber-bots/README.md
+.. _`3Commas Cyber Bots Home`: https://github.com/3commas-cyber-bots/README.md
 
 --------------------------------------------
 Scripts
@@ -13,7 +13,7 @@ Scripts
 * `TrailingStopLoss and TakeProfit`_
 * `Compound`_
 * `Watchlist`_
-* `Watchlist 100Eyes`_
+* `Watchlist 100eyes`_
 * `Watchlist Hodloo`_
 * `Watchlist Telegram`_
 * `TakeProfit Increment`_
@@ -35,12 +35,14 @@ Scripts
 .. _`DealCluster`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/DealCluster
 .. _`BotWatcher`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/BotWatcher
 
+--------------------------------------------
+Scripts
+--------------------------------------------
 -----------------------------------------------------------------
 Community
 -----------------------------------------------------------------
 
 * `Help and support`_
-* `Twitter @cyberjunky`_
 * `Contributing`_
 * `Donate`_
 
