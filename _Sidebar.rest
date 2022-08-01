@@ -1,6 +1,6 @@
-* `3Commas Cyber Bots Home`_
+* `Home`_
 
-.. _`3Commas Cyber Bots`: https://github.com/3commas-cyber-bots/README.md
+.. _`Home`: https://github.com/3commas-cyber-bots/README.md
 
 --------------------------------------------
 Scripts
@@ -35,6 +35,19 @@ Scripts
 .. _`DealCluster`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/DealCluster
 .. _`BotWatcher`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/BotWatcher
 
+-----------------------------------------------------------------
+Community
+-----------------------------------------------------------------
+
+* `Help and support`_
+* `Pothos users' group`_
+* `Twitter @pothosware`_
+* `IRC chat #pothos`_
+* `Slack workspace`_
+* `Contract services`_
+* `Developer blog`_
+* `Contributing`_
+* `Donate`_
 * [[How to contribute code|How-to-contribute-code]]  
 * [[Installation on PythonAnywhere Howto|pythonanywhere]]
 * [[Installation on Windows Howto|Installation-on-windows]]
