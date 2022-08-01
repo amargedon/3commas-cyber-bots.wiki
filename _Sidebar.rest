@@ -5,23 +5,34 @@
 --------------------------------------------
 Scripts
 --------------------------------------------
-
+* `AltRank`_
 * `GalaxyScore`_
-* `AltRank script`_
-* `CoinMarketCap script`_
-* `BotAssistExplorer script`_
-* `TrailingStopLoss script`_  
-* `TrailingStopLoss and TakeProfit script`_
-* `Compound script`_
-* `Watchlist script`_
-* `Watchlist 100Eyes script`_
-* `Watchlist Hodloo script`_
-* `Watchlist Telegram script`_
-* `TakeProfit Increment script`_
-* `DealCluster script`_
-* `BotWatcher script`_
+* `CoinMarketCap`_
+* `BotAssistExplorer`_
+* `TrailingStopLoss`_  
+* `TrailingStopLoss and TakeProfit`_
+* `Compound`_
+* `Watchlist`_
+* `Watchlist 100Eyes`_
+* `Watchlist Hodloo`_
+* `Watchlist Telegram`_
+* `TakeProfit Increment`_
+* `DealCluster`_
+* `BotWatcher`_
 
+.. _`AltRank`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/AltRank
 .. _`GalaxyScore`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/GalaxyScore
+.. _`CoinMarketCap`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/CoinMarketCap
+.. _`BotAssistExplorer`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/BotAssistExplorer
+.. _`TrailingStopLoss`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/TrailingStopLoss
+.. _`TrailingStopLoss and TakeProfit`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/TrailingStopLoss_and_TakeProfit
+.. _`Compound`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Compound
+.. _`Watchlist`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Watchlist
+.. _`Watchlist 100eyes`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Watchlist_100eyes
+.. _`Watchlist Hodloo`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Watchlist_Hodloo
+.. _`Watchlist Telegram`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Watchlist_Telegram
+.. _`DealCluster`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/DealCluster
+.. _`BotWatcher`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/BotWatcher
 
 * [[How to contribute code|How-to-contribute-code]]  
 * [[Installation on PythonAnywhere Howto|pythonanywhere]]
