@@ -31,6 +31,7 @@ Scripts
 .. _`Watchlist 100eyes`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Watchlist_100eyes
 .. _`Watchlist Hodloo`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Watchlist_Hodloo
 .. _`Watchlist Telegram`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Watchlist_Telegram
+.. _`TakeProfit Increment`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/TakeProfit_Increment
 .. _`DealCluster`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/DealCluster
 .. _`BotWatcher`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/BotWatcher
 
