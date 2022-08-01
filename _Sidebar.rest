@@ -40,14 +40,10 @@ Community
 -----------------------------------------------------------------
 
 * `Help and support`_
-* `Pothos users' group`_
-* `Twitter @pothosware`_
-* `IRC chat #pothos`_
-* `Slack workspace`_
-* `Contract services`_
-* `Developer blog`_
+* `Twitter @cyberjunky`_
 * `Contributing`_
 * `Donate`_
+
 * [[How to contribute code|How-to-contribute-code]]  
 * [[Installation on PythonAnywhere Howto|pythonanywhere]]
 * [[Installation on Windows Howto|Installation-on-windows]]
