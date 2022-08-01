@@ -1,3 +1,7 @@
+* `3Commas Cyber Bots Home`_
+
+.. _`3Commas Cyber Bots`: https://github.com/3commas-cyber-bots/README.md
+
 --------------------------------------------
 Scripts
 --------------------------------------------
@@ -16,6 +20,8 @@ Scripts
 * `TakeProfit Increment script`_
 * `DealCluster script`_
 * `BotWatcher script`_
+
+.. _`GalaxyScore script`: https://github.com/3commas-cyber-bots/wiki/GalaxyScore
 
 * [[How to contribute code|How-to-contribute-code]]  
 * [[Installation on PythonAnywhere Howto|pythonanywhere]]
