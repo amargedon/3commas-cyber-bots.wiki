@@ -48,10 +48,10 @@ Installation
 
 .. _`Getting started`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Getting_Started
 .. _`Linux`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Linux
-.. _`PythonAnywhere`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/PythonAnywhere
-.. _`Microsoft Windows`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Microsoft_Windows
-.. _`Synology NAS`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Synology_NAS
-.. _`Oracle Cloud`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Oracle_Cloud
+.. _`PythonAnywhere`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Installation-on-PythonAnywhere
+.. _`Microsoft Windows`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Installation-on-Microsoft-Windows
+.. _`Synology NAS`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Installation-on-Synology-NAS
+.. _`Oracle Cloud`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Installation-on-Oracle-Cloud
 .. _`Docker`: https://github.com/cyberjunky/3commas-cyber-bots/wiki/Docker
 
 -----------------------------------------------------------------
