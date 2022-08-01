@@ -1,5 +1,3 @@
-# How to install 3Commas Cyber Bot Helpers on Windows 10 or 11
-
 Open the Microsoft Store
 Search for -and install- 'Python 3.9'
 
