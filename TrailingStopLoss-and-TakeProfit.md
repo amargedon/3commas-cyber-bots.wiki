@@ -71,7 +71,7 @@ This is the layout of the config file used by the `trailingstoploss_tp.py` bot h
 - **activation-percentage** - from % of profit this object is valid for.
 - **initial-stoploss-percentage** - % of stoploss to set when activation-percentage is reached.
 - **sl-timeout** - stoploss timeout in seconds. (default = 0)
-
+- **activation-so-count** - don't activate before this number of safety order's are active for deal. (default = 0)
 - **sl-increment-factor** - % to increase the SL with, based on % profit after activation-percentage.
 - **tp-increment-factor** - % to increase the TP with, based on % profit after activation-percentage.
 
